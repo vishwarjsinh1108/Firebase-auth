@@ -1,0 +1,89 @@
+/* Login.css */
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #111; /* Black background */
+  color: #fff;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #111 0%, #000 100%);
+}
+
+.login-box {
+  background: #1a1a1a;
+  padding: 2.5rem;
+  border-radius: 1rem;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.7);
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+  border: 2px solid #ffc107;
+}
+
+.login-box h2 {
+  margin-bottom: 1.5rem;
+  color: #ffc107;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #2a2a2a;
+  color: #fff;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.login-box input:focus {
+  background: #333;
+  border: 1px solid #ffc107;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 1rem;
+  background: #ffc107;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  color: #111;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  background: #e6ac00;
+}
+
+.login-box p {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: #bbb;
+}
+
+.login-box .toggle-btn {
+  background: none;
+  border: none;
+  color: #ffc107;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+
+.login-box .toggle-btn:hover {
+  text-decoration: underline;
+}
